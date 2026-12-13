@@ -95,11 +95,9 @@ SDU-Smart-Elective-AI-Recommender/
 
 ## 🖼️ Project Screenshots
 
-A visual overview of the application's interface, main features, and functionality is available in the following document:
+Explore the application's interface and main features in the visual documentation below.
 
-📄 **[View Project Screenshots](docs/Project_Screenshots.pdf)**
-
-The document contains screenshots demonstrating the platform's interface and key features.
+📄 **[View Project Screenshots (PDF)](Project_Screenshots.pdf)**
 
 *The structure above represents the intended public repository organization.*
 
