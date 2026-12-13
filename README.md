@@ -122,10 +122,10 @@ It combines concepts from software development, data processing, artificial inte
 
 ## 👩‍💻 Author
 
-**Nazerke Supotaeva**
+**Nazerke Supotaeva,Kalykbergen Aiganym,Bekisheva Aisha,Serik Dias,Anuar Diana**
 
-Statistics and Data Science  
-Suleyman Demirel University (SDU)
+Statistics and Data Science students 
+SDU
 
 ---
 
