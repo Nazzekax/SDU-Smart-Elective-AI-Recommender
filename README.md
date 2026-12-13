@@ -84,7 +84,6 @@ SDU-Smart-Elective-AI-Recommender/
 │
 ├── app.py
 ├── README.md
-├── requirements.txt
 │
 ├── data/
 │   └── dataset.xlsx
