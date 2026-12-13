@@ -22,6 +22,7 @@ Choosing elective courses can be challenging, especially when students need to c
 This project aims to simplify that process by combining academic data, personalized recommendations, and AI-powered assistance in one platform.
 
 The system provides students with a more structured and convenient way to explore elective courses and plan their academic journey.
+
 ## 🌐 Live Demo
 
 <p align="center">
@@ -31,7 +32,7 @@ The system provides students with a more structured and convenient way to explor
 The application is publicly available online. Explore its interface and discover how AI-powered course recommendations and academic planning work.
 
 <p align="center">
-  🚀 **[LAUNCH LIVE APPLICATION](https://sdu-smart-elective-ai-recommender-au58jft3t8kdgmqozdyqur.streamlit.app/)**
+🚀 **[LAUNCH LIVE APPLICATION](https://sdu-smart-elective-ai-recommender-au58jft3t8kdgmqozdyqur.streamlit.app/)**
 </p>
 
 Platform: Streamlit Community Cloud
