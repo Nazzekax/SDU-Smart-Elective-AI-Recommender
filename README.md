@@ -25,18 +25,17 @@ The system provides students with a more structured and convenient way to explor
 
 ## 🌐 Live Demo
 
-<p align="center">
-  <strong>Explore the SDU Smart Elective & AI Recommender Platform</strong>
-</p>
+**Explore the SDU Smart Elective & AI Recommender Platform**
 
-The application is publicly available online. Explore its interface and discover how AI-powered course recommendations and academic planning work.
+The application is publicly available online. Visit the live platform to explore its features, discover AI-powered course recommendations, and experience personalized academic planning.
 
-<p align="center">
-🚀 **[LAUNCH LIVE APPLICATION](https://sdu-smart-elective-ai-recommender-au58jft3t8kdgmqozdyqur.streamlit.app/)**
-</p>
+🚀 **[Open Live Application](https://sdu-smart-elective-ai-recommender-au58jft3t8kdgmqozdyqur.streamlit.app/)**
 
-Platform: Streamlit Community Cloud
-Access: Public
+| Platform | Streamlit Community Cloud |
+|---|---|
+| Availability | Public |
+| Application | Live Demo |
+
 ## 🎯 Project Objectives
 
 - Simplify the elective course selection process.
