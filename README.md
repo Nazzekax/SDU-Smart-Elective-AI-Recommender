@@ -89,12 +89,18 @@ SDU-Smart-Elective-AI-Recommender/
 ├── data/
 │   └── dataset.xlsx
 │
-├── docs/
-│   └── user_stories.xlsx
-│
-└── images/
-    └── project_screenshots/
+└── docs/
+    ├── user_stories.xlsx
+    └── Project_Screenshots.pdf
 ```
+
+## 🖼️ Project Screenshots
+
+A visual overview of the application's interface, main features, and functionality is available in the following document:
+
+📄 **[View Project Screenshots](docs/Project_Screenshots.pdf)**
+
+The document contains screenshots demonstrating the platform's interface and key features.
 
 *The structure above represents the intended public repository organization.*
 
